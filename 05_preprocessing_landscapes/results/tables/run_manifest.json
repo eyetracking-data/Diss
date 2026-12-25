@@ -1,0 +1,50 @@
+{
+  "master_seed": 20270808,
+  "pipeline_order": [
+    "missing",
+    "outlier",
+    "normalization",
+    "capping",
+    "filtering"
+  ],
+  "n_candidates": 512,
+  "search_methods": [
+    "Random",
+    "Greedy",
+    "SimulatedAnnealing",
+    "BayesianOptimization"
+  ],
+  "n_search_seeds": 30,
+  "initial_design_size": 8,
+  "max_budget": 64,
+  "report_budgets": [
+    8,
+    16,
+    32,
+    48,
+    64
+  ],
+  "success_normalized_regret": 0.05,
+  "n_files_per_real_dataset": 12,
+  "segment_start_s": 10,
+  "segment_duration_s": 30,
+  "sampling_rates": {
+    "Autism": 60,
+    "ETDD70": 250,
+    "Synthetic": 120
+  },
+  "screen_bounds": {
+    "Autism": [
+      1920.0,
+      1080.0
+    ],
+    "ETDD70": [
+      1920.0,
+      1080.0
+    ],
+    "Synthetic": [
+      1920.0,
+      1080.0
+    ]
+  }
+}

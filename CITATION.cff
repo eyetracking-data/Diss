@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "If you use these artefacts, please cite them as below and cite the dissertation."
+title: "Research artefacts for the dissertation 'Preprocessing of Time-Series Data with a Focus on Eye Tracking'"
+type: software
+license: MIT
+authors:
+  - family-names: Landes
+    given-names: Jennifer
+    affiliation: University of Regensburg
+repository-code: "https://github.com/eyetracking-data"
+keywords:
+  - time series
+  - preprocessing
+  - eye tracking
+  - data quality

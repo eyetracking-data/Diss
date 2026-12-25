@@ -1,0 +1,10 @@
+rq,claim,value,status
+RQ2,Autism landscape,1 local-optimum node; 1 plateau; 1 basin; FDC=-0.638; neutrality=0.004,verified
+RQ2,ETDD70 landscape,16 local-optimum nodes; 2 plateaus; 2 basins; largest basin=0.516; ruggedness=0.135; neutrality=0.320,verified
+RQ2,Synthetic landscape,5 local-optimum nodes; 4 plateaus; 3 basins,verified
+RQ3,Autism Greedy evaluations,mean=41.6,verified
+RQ3,ETDD70 Greedy evaluations,mean=33.97 (~34),verified
+RQ3,Exact-optimum rates,Autism Greedy/SA/BO=1.00; ETDD70 SA=0.70; Synthetic BO=0.967,verified
+RQ4,Synthetic alignment,"rho(Q,-RMSE)=0.571; rho(Q,-MAE)=0.578",verified
+RQ4,Synthetic intrinsic optimum,2 tied global optima at Q=0.890; each has RMSE=60.8px,paper wording should acknowledge tie
+RQ4,Minimum-RMSE pipeline,RMSE=53.1px; intrinsic rank=339/512,verified

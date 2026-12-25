@@ -1,0 +1,13 @@
+dataset,method,mean_actual_evaluations,median_actual_evaluations,min_actual_evaluations,max_actual_evaluations
+Autism,BayesianOptimization,64.0,64.0,64,64
+Autism,Greedy,41.6,40.0,20,60
+Autism,Random,64.0,64.0,64,64
+Autism,SimulatedAnnealing,64.0,64.0,64,64
+ETDD70,BayesianOptimization,64.0,64.0,64,64
+ETDD70,Greedy,33.96666666666667,31.0,21,40
+ETDD70,Random,64.0,64.0,64,64
+ETDD70,SimulatedAnnealing,64.0,64.0,64,64
+Synthetic,BayesianOptimization,64.0,64.0,64,64
+Synthetic,Greedy,36.0,39.0,19,51
+Synthetic,Random,64.0,64.0,64,64
+Synthetic,SimulatedAnnealing,64.0,64.0,64,64

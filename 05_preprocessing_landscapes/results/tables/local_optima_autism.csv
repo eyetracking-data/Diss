@@ -1,0 +1,2 @@
+config_id,missing,outlier,normalization,capping,filtering,Q,spike_score,gap_score,distribution_fidelity,coverage_preservation,processed_spike_rate
+200,locf,isolation_forest,robust,none,none,0.8722142117362005,0.5023736197089973,0.9920405985427939,0.9967731877034737,0.997669440989537,0.04849916620344636

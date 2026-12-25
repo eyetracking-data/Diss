@@ -1,0 +1,53 @@
+# Local configuration may contain machine-specific paths or credentials.
+.env
+
+# Python environments, caches, and build artifacts are recreated locally.
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+build/
+dist/
+*.egg-info/
+
+# Published selector binaries are distributed as GitHub Release assets.
+# Their version and compatibility metadata remain tracked in artifacts/*/metadata.json.
+artifacts/*/selector.joblib
+
+# Jupyter creates these folders automatically.
+.ipynb_checkpoints/
+
+# Raw source data remain outside this repository. Published benchmark tables,
+# result files, and final model artifacts are intentionally versioned.
+data/*
+!data/README.md
+!data/eye_tracking.md
+!data/weather.md
+!data/traffic.md
+!data/person_info_examples/
+!data/person_info_examples/*.json
+
+# Unreviewed local runs are disposable and must not be committed by accident.
+scratch/
+tmp/
+notebooks/algorithm/*/outputs/
+!notebooks/algorithm/synthetic_example/
+!notebooks/algorithm/synthetic_example/outputs/
+!notebooks/algorithm/synthetic_example/outputs/**
+
+# macOS Finder metadata is local to each machine.
+.DS_Store
+
+# Files Created by provenance pipline
+prov/template/time_series_template_prov_graph.dot
+prov/template/time_series_template_prov_graph.pdf
+prov/template/time_series_template_prov_graph.png
+prov/template/time_series_template_prov_graph.svg
+prov/template/time_series_template_prov.json
+prov/template/time_series_template_provdeck.json
+prov/time_series_example/time_series_prov.dot
+prov/time_series_example/time_series_prov.json
+prov/time_series_example/time_series_prov.pdf
+prov/time_series_example/time_series_prov.png
+prov/time_series_example/time_series_prov.svg
+prov/time_series_example/time_series_provdeck.json

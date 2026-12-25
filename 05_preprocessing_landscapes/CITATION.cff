@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you use this artifact, please cite the associated paper."
+title: "Preprocessing Landscapes: Reproducibility Artifact"
+type: software
+authors:
+  - family-names: "Landes"
+    given-names: "Jennifer"
+    orcid: "https://orcid.org/0009-0003-1914-598X"
+  - family-names: "Klettke"
+    given-names: "Meike"
+    orcid: "https://orcid.org/0000-0003-0551-8389"
+repository-code: "https://github.com/eyetracking-data/Preprocessing-Landscapes"
+date-released: 2026-09-10

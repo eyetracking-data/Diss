@@ -1,0 +1,13 @@
+dataset,method,exact_optimum_rate,n_runs
+Autism,BayesianOptimization,1.0,30
+Autism,Greedy,1.0,30
+Autism,Random,0.06666666666666667,30
+Autism,SimulatedAnnealing,1.0,30
+ETDD70,BayesianOptimization,0.5333333333333333,30
+ETDD70,Greedy,0.4,30
+ETDD70,Random,0.6,30
+ETDD70,SimulatedAnnealing,0.7,30
+Synthetic,BayesianOptimization,0.9666666666666667,30
+Synthetic,Greedy,0.5666666666666667,30
+Synthetic,Random,0.23333333333333334,30
+Synthetic,SimulatedAnnealing,0.4,30

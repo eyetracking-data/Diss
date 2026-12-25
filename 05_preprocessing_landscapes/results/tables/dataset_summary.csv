@@ -1,0 +1,4 @@
+dataset,subjects,total_samples,mean_valid_fraction,sampling_rate_hz
+Autism,12,21600,0.997037037037037,60
+ETDD70,12,90000,1.0,250
+Synthetic,12,43200,0.9252777777777778,120

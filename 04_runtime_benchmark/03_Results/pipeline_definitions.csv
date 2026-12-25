@@ -1,0 +1,11 @@
+id,name,definition
+P1,Linear interpolation,"Linear interpolation of x, y and pupil; edge values filled from nearest valid sample."
+P2,Mean imputation,"Column-wise mean replacement for missing x, y and pupil values."
+P3,Forward/backward fill,"Last observation carried forward, then backward fill for leading gaps."
+P4,Linear + Winsor,Linear interpolation followed by 1%/99% Winsorization.
+P5,Linear + robust clip,Linear interpolation followed by median/MAD-based clipping (6 robust SD).
+P6,Linear + median filter,Linear interpolation followed by a 5-sample median filter on x and y.
+P7,Linear + Butterworth,Linear interpolation followed by a third-order 12 Hz low-pass Butterworth filter.
+P8,Linear + robust clip + Butterworth,"Linear interpolation, robust clipping, then Butterworth smoothing."
+P9,Linear + Isolation Forest + Butterworth,"Linear interpolation, Isolation Forest anomaly repair (0.5% contamination), then Butterworth smoothing."
+P10,KNN + Winsor + Butterworth,"5-neighbour KNN imputation using normalized time/x/y/pupil, then Winsorization and Butterworth smoothing."
